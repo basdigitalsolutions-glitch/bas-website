@@ -8,7 +8,7 @@ function selectScenario(value) {
   const action = document.querySelector('.demo-footer .btn');
   if (action) {
     const french = document.documentElement.lang === 'fr';
-    action.href = value === '2' ? (french ? '/rfq-fr.html#rfq-audit' : '/rfq.html#rfq-audit') : '#contact';
+    action.href = value === '2' ? (french ? '/rfq-fr#rfq-audit' : '/rfq#rfq-audit') : '#contact';
     action.textContent = value === '2' ? (french ? 'Demander le bilan RFQ · 30 min' : 'Request the RFQ audit · 30 min') : (french ? 'Demander le bilan Web · 15 min' : 'Request the website review · 15 min');
   }
 }
