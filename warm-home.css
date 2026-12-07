@@ -68,3 +68,5 @@ main section{padding:56px 0}
 .ws-cmp td.ws-us{background:var(--sage-l,#E3EFEC);border-radius:10px;padding:8px 10px;margin-bottom:6px}
 .ws-cmp td.ws-us::before{color:#0B5C55}
 }
+
+.ws-pr .ws-was{font-size:22px;font-weight:600;color:var(--slate);text-decoration-thickness:2px;margin-right:4px}
