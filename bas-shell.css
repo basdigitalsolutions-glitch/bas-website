@@ -111,3 +111,17 @@ body{background:var(--sand);color:var(--navy);line-height:1.6}
 h1,h2,h3,h4{letter-spacing:-.02em}
 .card,.tile,.form,.chat,.req{box-shadow:var(--shadow)}
 .final p a{color:#fff;text-decoration:underline}.final p a:hover{color:var(--amber-t)}
+
+/* social icons */
+.bx-soc,.bx-socbig{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.bx-soc a,.bx-socbig a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;min-height:42px;border-radius:50%;padding:0;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .15s}
+.bx-soc a:hover,.bx-socbig a:hover{transform:translateY(-2px);text-decoration:none}
+.bx-footer .bx-soc-h{color:#fff;font-weight:700;margin:16px 0 0}
+.bx-followband{background:#F3EFE6;padding:28px 20px;text-align:center;border-top:1px solid #e4dccb}
+.bx-followband p{margin:0;font-family:"Inter",system-ui,sans-serif;font-weight:800;font-size:18px;color:#131A26}
+.bx-followband .bx-socbig{justify-content:center;gap:14px}
+.bx-followband .bx-socbig a{width:52px;height:52px}
+.bx-followband .bx-socbig svg{width:28px;height:28px}
+.bx-footer div.bx-soc,footer div.bx-soc{display:flex!important;gap:10px}
+.bx-footer .bx-soc a{margin:0}
+.bx-footer .bx-soc a{box-shadow:0 0 0 2px rgba(255,255,255,.28)}
