@@ -39,12 +39,17 @@
 
   // Show the section only if the server says the feature is on. The free hosting plan sleeps when idle and can take
   // up to a minute to wake, so ask as soon as the page opens (which wakes it) and keep asking for about 90 seconds.
+  // When the preview is on, the hero's second button points to it instead of the scripted demo.
+  function showHeroTry() {
+    var ht = document.getElementById("hero-try"), hd = document.getElementById("hero-demo");
+    if (ht) { ht.hidden = false; if (hd) hd.hidden = true; }
+  }
   var started = Date.now();
   function check() {
     var ctl = new AbortController(), t0 = setTimeout(function () { ctl.abort(); }, 12000);
     fetch(API + "/health", { signal: ctl.signal }).then(function (r) { return r.json(); })
       .then(function (h) {
-        if (h && h.instant === true) { sec.hidden = false; return; }
+        if (h && h.instant === true) { sec.hidden = false; showHeroTry(); return; }
         if (!h || h.ok !== true) throw new Error("not ready"); // server answered but is not ready: keep trying
       })
       .catch(function () { if (Date.now() - started < 90000) setTimeout(check, 3000); })
