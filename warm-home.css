@@ -87,3 +87,4 @@ main section{padding:56px 0}
 @media(min-width:900px){.ws-cmp table{min-width:780px}}
 
 .ws-plans.ws-grid2{max-width:860px;margin-left:auto;margin-right:auto}.ws-more{max-width:860px;margin:18px auto 0}.ws-more>div{padding:0 18px 18px}.ws-more .ws-pn{margin:12px 0 0}
+.ws-cta .btn[hidden]{display:none}
