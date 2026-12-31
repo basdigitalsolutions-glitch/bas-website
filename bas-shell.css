@@ -18,7 +18,7 @@
 .bx-cta:hover{background:#0B5C55}
 .bx-menu{flex:0 0 auto;position:relative}
 .bx-menu summary{list-style:none;cursor:pointer;min-height:44px;min-width:44px;padding:11px 12px;border:1.5px solid #DFD8C8;border-radius:10px;background:#FDFBF7;font-weight:700;font-size:14px;color:#131A26;display:block;text-align:center}
-.bx-menu summary::-webkit-details-marker{display:none}.bx-menu summary::after{content:none}
+.bx-menu summary::-webkit-details-marker{display:none}.bx-menu summary::after,.bx-menu[open] summary::after{content:none!important}
 .bx-mlinks{position:absolute;right:0;top:52px;width:min(300px,calc(100vw - 40px));background:#FDFBF7;border:1px solid #DFD8C8;border-radius:14px;box-shadow:0 18px 40px rgba(38,41,42,.16);padding:8px;display:grid}
 .bx-mlinks a{white-space:normal}
 .bx-mlinks .bx-mcta{background:#0F766E;color:#fff;text-align:center;margin-top:6px;border-radius:999px}
