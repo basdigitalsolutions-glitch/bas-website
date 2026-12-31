@@ -25,7 +25,7 @@
 .industry-card dl>div{display:block;padding:10px 0}
 .industry-card dt{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:#4B5563}
 .industry-card dd{font-weight:400;margin:3px 0 0}
-#salon-demo,#industry-examples,#what-it-does,#ai-business-assistant{scroll-margin-top:95px}
+#salon-demo,#industry-examples,#what-it-does,#ai-business-assistant{scroll-margin-top:0}
 @media(max-width:1080px){.assistant-nav{white-space:normal}.links{gap:12px}.links .assistant-nav{font-size:13px}}
 @media(max-width:850px){.assistant-feature{grid-template-columns:1fr}.industry-grid{grid-template-columns:1fr}}
 @media(max-width:540px){.assistant-feature{padding:20px}.bubble{max-width:92%;padding:13px 16px}.assistant-video video{border-radius:8px}.assistant-nav{font-size:14px}}

@@ -13,7 +13,7 @@ img,svg{max-width:100%}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 section{padding:64px 0}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--copper);margin-bottom:10px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#92400E;margin-bottom:10px}
 .sub{color:var(--muted);max-width:660px;margin-top:12px;font-size:18px}
 .center{text-align:center}.center .sub{margin-left:auto;margin-right:auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700;text-decoration:none;border-radius:999px;padding:12px 24px;transition:background .15s,transform .15s;text-align:center}
@@ -230,3 +230,7 @@ a.tile{text-decoration:none;color:inherit}
 .pain .tile{padding:18px}
 .pain h3{margin:0 0 6px;font-size:18px}
 .pain p{margin:0}
+
+/* demo links land on the chat itself; on phones the chat comes before the sample prices */
+#demo-chat{scroll-margin-top:8px}
+@media(max-width:899px){.demo-grid>.demo-side{order:2}}
