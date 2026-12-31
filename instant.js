@@ -44,12 +44,25 @@
     var ht = document.getElementById("hero-try"), hd = document.getElementById("hero-demo");
     if (ht) { ht.hidden = false; if (hd) hd.hidden = true; }
   }
+  // Revealing the section adds height above the rest of the page. If the visitor has already scrolled (or arrived on
+  // a link such as /#pricing), keep what they are looking at in place.
+  var jumped = Date.now();
+  window.addEventListener("hashchange", function () { jumped = Date.now(); });
+  function reveal() {
+    var next = sec.nextElementSibling, y0 = next ? next.getBoundingClientRect().top : 0;
+    sec.hidden = false; showHeroTry();
+    var target = Date.now() - jumped < 3000 && location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (target) { target.scrollIntoView(); return; } // a link was just tapped: finish at its new position
+    if (!next || y0 > window.innerHeight * 0.5) return;
+    var d = next.getBoundingClientRect().top - y0;
+    if (Math.abs(d) > 1) window.scrollBy({ top: d, left: 0, behavior: "instant" });
+  }
   var started = Date.now();
   function check() {
     var ctl = new AbortController(), t0 = setTimeout(function () { ctl.abort(); }, 12000);
     fetch(API + "/health", { signal: ctl.signal }).then(function (r) { return r.json(); })
       .then(function (h) {
-        if (h && h.instant === true) { sec.hidden = false; showHeroTry(); return; }
+        if (h && h.instant === true) { reveal(); return; }
         if (!h || h.ok !== true) throw new Error("not ready"); // server answered but is not ready: keep trying
       })
       .catch(function () { if (Date.now() - started < 90000) setTimeout(check, 3000); })
