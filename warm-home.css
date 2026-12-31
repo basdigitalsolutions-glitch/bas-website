@@ -90,3 +90,8 @@ main section{padding:56px 0}
 .ws-cta .btn[hidden]{display:none}
 
 .ws-plans.ws-one{grid-template-columns:1fr;max-width:560px}.ws-more .ws-tick{margin-top:12px}
+
+/* salon-first home page */
+.ws-star{max-width:640px;margin:28px auto 0;border:2px solid var(--teal);border-radius:20px}
+.ws-others{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.ws-others a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1.5px solid var(--teal);border-radius:999px;color:var(--teal-h);font-weight:700;text-decoration:none}
