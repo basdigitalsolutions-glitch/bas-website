@@ -26,7 +26,7 @@ window.addEventListener("message",function(e){
   var d=e.data;if(typeof d==="string"){try{d=JSON.parse(d)}catch(x){return}}
   if(!d||!d.event)return;
   if(d.event==="Tally.FormLoaded"){loaded=true;clearTimeout(timer);if(help)help.classList.remove("show")}
-  if(d.event==="Tally.FormSubmitted"){sent=true;box.scrollIntoView({block:"center"})}
+  if(d.event==="Tally.FormSubmitted"){sent=true;setTimeout(function(){window.scrollTo({top:Math.max(0,box.getBoundingClientRect().top+window.pageYOffset-120),behavior:"auto"})},500)}
 });
 if(ask){
   document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href="#request-trial"],a[href="#personalized-demo"]');if(a)load(kindFrom(a.getAttribute("href")))});
