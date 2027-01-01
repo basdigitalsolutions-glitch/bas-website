@@ -105,3 +105,11 @@ main .door{background:var(--deep);color:#fff}.door .half{align-items:start}
 .ws-quote{border:0;border-top:1px solid var(--k);border-radius:0;box-shadow:none;background:none;padding:24px 0}.ws-qlogo{height:40px;width:auto}
 .ws-quote blockquote{font-size:20px;margin:14px 0}.ws-qres{font-weight:600;margin-top:12px}
 .ws-qshot{max-width:640px;margin-top:28px}.ws-qshot img{width:100%;height:auto}
+
+/* ---- Three everyday questions ---- */
+#problems{padding-bottom:0}
+.asks{list-style:none;display:grid;gap:28px;margin-top:36px}
+.asks li{border-top:3px solid var(--cu);padding-top:18px}
+.asks h3{font-size:clamp(23px,2.1vw,28px)}.asks p{color:var(--g);margin-top:10px;max-width:26em}
+@media(min-width:900px){.asks{grid-template-columns:repeat(3,1fr);gap:40px}}
+.say2+.plain{margin-top:20px;font-weight:400;color:var(--g)}.plain+p{margin-top:20px;font-weight:600}

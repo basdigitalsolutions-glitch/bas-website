@@ -3,7 +3,7 @@
 @font-face{font-family:"Red Hat Display";font-weight:300 900;font-display:swap;src:url(fonts/red-hat-display-latin-wght-normal.woff2) format("woff2")}
 @font-face{font-family:"Red Hat Text";font-weight:300 700;font-display:swap;src:url(fonts/red-hat-text-latin-wght-normal.woff2) format("woff2")}
 :root{--bg:#FBF7EE;--k:#2B2A28;--deep:#1C2A3A;--t:#4A6350;--td:#374B3C;--cu:#96481F;--tint:#F7E4D6;--g:#5E5A53;--hl:#DDD3C1;--pale:#F2EBDD;
---cream:var(--bg);--sand:var(--bg);--paper:var(--bg);--ivory:var(--bg);--ink:var(--k);--navy:var(--k);--muted:var(--g);--slate:var(--g);--line:var(--hl);--hair:var(--hl);--sage:var(--t);--sage-d:var(--td);--teal:var(--t);--teal-h:var(--td);--copper:var(--cu);--serif:"Red Hat Display",system-ui,sans-serif;--sans:"Red Hat Text",system-ui,-apple-system,"Segoe UI",sans-serif}
+--cream:var(--bg);--sand:var(--bg);--paper:var(--bg);--ivory:var(--bg);--ink:var(--k);--navy:var(--k);--muted:var(--g);--slate:var(--g);--line:var(--hl);--hair:var(--hl);--sage:var(--t);--sage-d:var(--td);--teal:var(--t);--teal-h:var(--td);--copper:var(--cu);--serif:"Red Hat Display","RHD fallback",system-ui,sans-serif;--sans:"Red Hat Text","RHT fallback",system-ui,-apple-system,"Segoe UI",sans-serif}
 html,body{background:var(--bg)}html{scroll-padding-top:96px}
 body{font-size:17px;line-height:1.6}
 h1,h2,h3{font-family:var(--serif);font-weight:700;text-wrap:balance}
@@ -123,7 +123,7 @@ main .btn{text-decoration:none}
 .sdemo h1,.sdemo h2:not(.demo-shell h2){font-family:var(--serif)!important;font-weight:700!important;letter-spacing:-.022em!important}
 .sdemo .hero h1 em{color:var(--t)}
 .sdemo .demo-shell{border-radius:10px;box-shadow:none;border-color:#BFB39D}
-.sdemo footer{background:#151F2C!important}
+.sdemo .footer{background:#151F2C!important}
 .demo-side,.demo-side>*,.demo-grid>*{min-width:0}.order h3{overflow-wrap:anywhere}
 .sdemo main>section:not(.hero):nth-of-type(even),.sdemo [class*=proof],.sdemo [class*=explain]{background:var(--pale)!important}
 @media(max-width:360px){.hn .w{padding:0 12px;gap:2px}.hn .logo{min-width:0;flex:0 1 auto}.hn .logo img{width:104px}.bx-menu summary{padding:0 10px}.lang a,.lang span{min-width:40px}.order .oi li{gap:6px}}
@@ -134,3 +134,12 @@ main .btn{text-decoration:none}
 .order .ob{border-color:var(--t);color:var(--td)}
 .center+.faq{margin-top:32px}
 #personalized-demo .eyebrow{color:#E9A783!important}
+/* Fallback fonts sized like Red Hat, so text does not move when the real font arrives */
+@font-face{font-family:"RHD fallback";src:local("Arial Bold"),local("Arial"),local("Liberation Sans Bold");size-adjust:100%}
+@font-face{font-family:"RHT fallback";src:local("Arial"),local("Liberation Sans");size-adjust:100%}
+/* Sample salon page: comfortable taps and readable labels */
+.sdemo button,.sdemo .btn{min-height:44px}.sdemo button{min-width:44px;font-size:max(14px,1em)}
+.hd small,.chat .hd span,.phone small{font-size:14px!important}
+.sdemo .eyebrow,.sdemo .demo-tag,.sdemo .toplink,.sdemo .steps-mini>div,.sdemo .studio-caption,.sdemo .mock-cover .mini,.sdemo .mock-cover p,.sdemo .chat-head-sub,.sdemo .chat-disclaimer,.sdemo .booking-form p,.sdemo .booking-grid label,.sdemo .booking-result,.sdemo .footer,.sdemo .quick{font-size:14px!important;letter-spacing:normal!important}
+.phone .hd small{font-size:14px}
+.bx-doc{font-family:var(--sans)}
