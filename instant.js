@@ -85,6 +85,7 @@
         if (!x.ok || !x.j.demo_url) { out.textContent = T.errors[x.j && x.j.error] || T.errors.other; return; }
         var a = document.createElement("a");
         a.className = "btn btn-p"; a.href = x.j.demo_url + (fr ? "" : ""); a.target = "_blank"; a.rel = "noopener"; a.textContent = T.open;
+        if (window.basCount) window.basCount("preview_ready");
         out.textContent = T.ready + (x.j.name || "") + " "; out.appendChild(a);
       })
       .catch(function () { out.textContent = T.errors.other; })
